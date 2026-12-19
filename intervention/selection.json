@@ -1,0 +1,7 @@
+{
+  "cause": "empty at output limit",
+  "evidence": "16 of 16 baseline attempts. Request 1 ended at the 1,024-token limit with reasoning only and no text or tool call. See analysis/reviews.csv.",
+  "mitigation": "intervention/proxy.py: disable reasoning on requests that ask for it under the 1,024-token limit; retry an empty length-stopped reply once with a course-correction message.",
+  "model": "A",
+  "reason": "Model A (qwen3:8b) accepts think=false. Model B (qwen3:4b) advertises only think=true, and a live request with reasoning_effort none still returned reasoning text as content, so the mitigation cannot act on B."
+}

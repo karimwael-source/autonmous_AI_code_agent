@@ -84,7 +84,12 @@ def run_worker(box, output, job, meta, chat):
                     raise TimeoutError("Attempt time budget exhausted")
                 line = messages.get(timeout=remaining)
                 if line is None:
-                    raise RuntimeError("Unexpected SDK exit. Inspect sdk.log")
+                    if started is None:
+                        raise RuntimeError("Unexpected SDK exit. Inspect sdk.log")
+                    # The agent under test raised after readiness (e.g. on an empty reply): a scored outcome.
+                    meta["stop_reason"] = "error"
+                    meta["error"] = "SDK exited during the attempt. Inspect sdk.log"
+                    break
                 kind, obj = json.loads(line)
                 if kind == "ready":
                     started = time.monotonic()
