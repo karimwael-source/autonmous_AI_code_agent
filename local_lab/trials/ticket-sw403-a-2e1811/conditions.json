@@ -1,0 +1,8 @@
+{
+  "model": "sw403-a",
+  "no_think_prompt": false,
+  "wall_limit_seconds": 2100,
+  "request_effort_none": true,
+  "already_loaded": true,
+  "purpose": "unscored ticket exercise"
+}

@@ -1,0 +1,6 @@
+{
+  "model": "sw403-a",
+  "no_think_prompt": true,
+  "wall_limit_seconds": 2100,
+  "purpose": "unscored ticket exercise"
+}

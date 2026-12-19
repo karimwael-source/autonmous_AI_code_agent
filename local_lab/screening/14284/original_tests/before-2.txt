@@ -1,0 +1,40 @@
+Original tests retained for control
+Reference test hash c49663ae97dc33b1a5bdb07dcb5c221ac78088ebbde4824949774b350aecd517
+Local version 9.1.1+lab.6a30f9e5 archive 6a30f9e5764d106ce5a37e5bb706e797d46e318f
+======================================================================================================== test session starts =========================================================================================================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a30f9e5, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/check/pytest-6a30f9e5764d106ce5a37e5bb706e797d46e318f
+configfile: pyproject.toml
+collecting ... collected 28 items
+
+testing/logging/test_fixture.py::test_change_level PASSED                [  3%]
+testing/logging/test_fixture.py::test_change_level_logging_disabled PASSED [  7%]
+testing/logging/test_fixture.py::test_with_statement_at_level PASSED     [ 10%]
+testing/logging/test_fixture.py::test_with_statement_at_level_logging_disabled PASSED [ 14%]
+testing/logging/test_fixture.py::test_with_statement_filtering PASSED    [ 17%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[CRITICAL-40] PASSED [ 21%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[ERROR-30] PASSED [ 25%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[WARNING-20] PASSED [ 28%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[INFO-10] PASSED [ 32%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[DEBUG-0] PASSED [ 35%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTSET-0] PASSED [ 39%]
+testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTVALIDLEVEL-0] PASSED [ 42%]
+testing/logging/test_fixture.py::test_log_access PASSED                  [ 46%]
+testing/logging/test_fixture.py::test_messages PASSED                    [ 50%]
+testing/logging/test_fixture.py::test_record_tuples PASSED               [ 53%]
+testing/logging/test_fixture.py::test_unicode PASSED                     [ 57%]
+testing/logging/test_fixture.py::test_clear PASSED                       [ 60%]
+testing/logging/test_fixture.py::test_captures_for_all_stages PASSED     [ 64%]
+testing/logging/test_fixture.py::test_clear_for_call_stage PASSED        [ 67%]
+testing/logging/test_fixture.py::test_fixture_help PASSED                [ 71%]
+testing/logging/test_fixture.py::test_change_level_undo PASSED           [ 75%]
+testing/logging/test_fixture.py::test_change_disabled_level_undo PASSED  [ 78%]
+testing/logging/test_fixture.py::test_change_level_undoes_handler_level PASSED [ 82%]
+testing/logging/test_fixture.py::test_ini_controls_global_log_level PASSED [ 85%]
+testing/logging/test_fixture.py::test_can_override_global_log_level PASSED [ 89%]
+testing/logging/test_fixture.py::test_can_capture_non_propagating_logger PASSED [ 92%]
+testing/logging/test_fixture.py::test_captures_despite_exception PASSED  [ 96%]
+testing/logging/test_fixture.py::test_log_report_captures_according_to_config_option_upon_failure PASSED [100%]
+
+========================================================================================================= 28 passed in 0.49s =========================================================================================================
