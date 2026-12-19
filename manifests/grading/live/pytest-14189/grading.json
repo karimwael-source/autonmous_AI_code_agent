@@ -1,0 +1,52 @@
+{
+  "FAIL_TO_PASS": [
+    "testing/logging/test_fixture.py::test_with_statement_filtering_already_present",
+    "testing/logging/test_fixture.py::test_with_statement_nested_filtering"
+  ],
+  "PASS_TO_PASS": [
+    "testing/logging/test_fixture.py::test_can_capture_non_propagating_logger",
+    "testing/logging/test_fixture.py::test_can_override_global_log_level",
+    "testing/logging/test_fixture.py::test_captures_despite_exception",
+    "testing/logging/test_fixture.py::test_captures_for_all_stages",
+    "testing/logging/test_fixture.py::test_change_disabled_level_undo",
+    "testing/logging/test_fixture.py::test_change_level",
+    "testing/logging/test_fixture.py::test_change_level_logging_disabled",
+    "testing/logging/test_fixture.py::test_change_level_undo",
+    "testing/logging/test_fixture.py::test_change_level_undoes_handler_level",
+    "testing/logging/test_fixture.py::test_clear",
+    "testing/logging/test_fixture.py::test_clear_for_call_stage",
+    "testing/logging/test_fixture.py::test_fixture_help",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[CRITICAL-40]",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[DEBUG-0]",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[ERROR-30]",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[INFO-10]",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTSET-0]",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTVALIDLEVEL-0]",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[WARNING-20]",
+    "testing/logging/test_fixture.py::test_ini_controls_global_log_level",
+    "testing/logging/test_fixture.py::test_log_access",
+    "testing/logging/test_fixture.py::test_log_report_captures_according_to_config_option_upon_failure",
+    "testing/logging/test_fixture.py::test_messages",
+    "testing/logging/test_fixture.py::test_record_tuples",
+    "testing/logging/test_fixture.py::test_unicode",
+    "testing/logging/test_fixture.py::test_with_statement_at_level",
+    "testing/logging/test_fixture.py::test_with_statement_at_level_logging_disabled",
+    "testing/logging/test_fixture.py::test_with_statement_filtering"
+  ],
+  "gold_files": [
+    "src/_pytest/logging.py"
+  ],
+  "merged_sha": "c7f9e75c5d3b04bf96e8389a9eac6d98da2be8f4",
+  "parent_count": 2,
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-v",
+    "-ra",
+    "--tb=short",
+    "--color=no",
+    "testing/logging/test_fixture.py"
+  ],
+  "test_file": "testing/logging/test_fixture.py"
+}

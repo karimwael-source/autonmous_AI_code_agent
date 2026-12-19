@@ -1,0 +1,8 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Lite",
+  "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+  "sampling": "sorted IDs, random.Random(int(student_id)).sample(ids, 4)",
+  "sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+  "size": 300,
+  "split": "test"
+}

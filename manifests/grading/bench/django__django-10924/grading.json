@@ -1,0 +1,12 @@
+{
+  "FAIL_TO_PASS": [
+    "test_callable_path (model_fields.test_filepathfield.FilePathFieldTests)"
+  ],
+  "PASS_TO_PASS": [
+    "test_path (model_fields.test_filepathfield.FilePathFieldTests)"
+  ],
+  "gold_files": [
+    "django/db/models/fields/__init__.py"
+  ],
+  "version": "3.0"
+}

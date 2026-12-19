@@ -1,0 +1,554 @@
+Reference test hash 486a6ce3b80471779f64d5e2d38086790168f273d723aee71b6c71931cf43c1d
+Local version 9.1.1+lab.6a9ba0f0 archive 6a9ba0f02f827a54cff6ab4da0dddecd65444ff6
+======================================================================================================== test session starts =========================================================================================================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6
+configfile: pyproject.toml
+collecting ... collected 161 items
+
+testing/test_doctest.py::TestLiterals::test_number_re PASSED             [  0%]
+testing/test_doctest.py::test_warning_on_unwrap_of_broken_object[None] PASSED [  1%]
+testing/test_doctest.py::test_warning_on_unwrap_of_broken_object[is_mocked] PASSED [  1%]
+testing/test_doctest.py::test_warning_on_unwrap_of_broken_object[lambda_none] PASSED [  2%]
+testing/test_doctest.py::test_warning_on_unwrap_of_broken_object[lambda_false] PASSED [  3%]
+testing/test_doctest.py::test_warning_on_unwrap_of_broken_object[lambda_true] PASSED [  3%]
+testing/test_doctest.py::test_is_setup_py_not_named_setup_py PASSED      [  4%]
+testing/test_doctest.py::test_is_setup_py_is_a_setup_py[setuptools] PASSED [  4%]
+testing/test_doctest.py::test_is_setup_py_is_a_setup_py[distutils.core] PASSED [  5%]
+testing/test_doctest.py::test_is_setup_py_different_encoding[setuptools] PASSED [  6%]
+testing/test_doctest.py::test_is_setup_py_different_encoding[distutils.core] PASSED [  6%]
+testing/test_doctest.py::test_is_main_py[__main__.py-True] PASSED        [  7%]
+testing/test_doctest.py::test_is_main_py[__init__.py-False] PASSED       [  8%]
+testing/test_doctest.py::TestDoctests::test_collect_testtextfile PASSED  [  8%]
+testing/test_doctest.py::TestDoctests::test_collect_module_empty PASSED  [  9%]
+testing/test_doctest.py::TestDoctests::test_collect_module_single_modulelevel_doctest PASSED [  9%]
+testing/test_doctest.py::TestDoctests::test_collect_module_two_doctest_one_modulelevel PASSED [ 10%]
+testing/test_doctest.py::TestDoctests::test_collect_module_two_doctest_no_modulelevel[__init__] PASSED [ 11%]
+testing/test_doctest.py::TestDoctests::test_collect_module_two_doctest_no_modulelevel[whatever] PASSED [ 11%]
+testing/test_doctest.py::TestDoctests::test_simple_doctestfile PASSED    [ 12%]
+testing/test_doctest.py::TestDoctests::test_importmode PASSED            [ 13%]
+testing/test_doctest.py::TestDoctests::test_new_pattern PASSED           [ 13%]
+testing/test_doctest.py::TestDoctests::test_multiple_patterns PASSED     [ 14%]
+testing/test_doctest.py::TestDoctests::test_encoding[foo-ascii] PASSED   [ 14%]
+testing/test_doctest.py::TestDoctests::test_encoding[\xf6\xe4\xfc-latin1] PASSED [ 15%]
+testing/test_doctest.py::TestDoctests::test_encoding[\xf6\xe4\xfc-utf-8] PASSED [ 16%]
+testing/test_doctest.py::TestDoctests::test_doctest_unexpected_exception PASSED [ 16%]
+testing/test_doctest.py::TestDoctests::test_doctest_outcomes PASSED      [ 17%]
+testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[False-skip] FAILED [ 18%]
+testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[False-xfail] FAILED [ 18%]
+testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[True-skip] FAILED [ 19%]
+testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[True-xfail] FAILED [ 19%]
+testing/test_doctest.py::TestDoctests::test_docstring_partial_context_around_error PASSED [ 20%]
+testing/test_doctest.py::TestDoctests::test_docstring_full_context_around_error PASSED [ 21%]
+testing/test_doctest.py::TestDoctests::test_doctest_linedata_missing PASSED [ 21%]
+testing/test_doctest.py::TestDoctests::test_doctest_linedata_on_property PASSED [ 22%]
+testing/test_doctest.py::TestDoctests::test_doctest_no_linedata_on_overridden_property PASSED [ 22%]
+testing/test_doctest.py::TestDoctests::test_doctest_unex_importerror_only_txt PASSED [ 23%]
+testing/test_doctest.py::TestDoctests::test_doctest_unex_importerror_with_module PASSED [ 24%]
+testing/test_doctest.py::TestDoctests::test_doctestmodule PASSED         [ 24%]
+testing/test_doctest.py::TestDoctests::test_doctest_cached_property PASSED [ 25%]
+testing/test_doctest.py::TestDoctests::test_doctestmodule_external_and_issue116 PASSED [ 26%]
+testing/test_doctest.py::TestDoctests::test_txtfile_failing PASSED       [ 26%]
+testing/test_doctest.py::TestDoctests::test_txtfile_with_fixtures PASSED [ 27%]
+testing/test_doctest.py::TestDoctests::test_txtfile_with_usefixtures_in_ini PASSED [ 27%]
+testing/test_doctest.py::TestDoctests::test_doctestmodule_with_fixtures PASSED [ 28%]
+testing/test_doctest.py::TestDoctests::test_module_fixture_available_to_normal_test_with_doctestmodules PASSED [ 29%]
+testing/test_doctest.py::TestDoctests::test_doctestmodule_three_tests PASSED [ 29%]
+testing/test_doctest.py::TestDoctests::test_doctestmodule_two_tests_one_fail PASSED [ 30%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-number-0.-False] FAILED [ 31%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-number-0.-True] PASSED [ 31%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-number-1 / 0-False] FAILED [ 32%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-number-1 / 0-True] PASSED [ 32%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-0.-False] FAILED [ 33%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-0.-True] PASSED [ 34%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-1 / 0-False] FAILED [ 34%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-1 / 0-True] PASSED [ 35%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-0.-False] FAILED [ 36%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-0.-True] PASSED [ 36%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-1 / 0-False] FAILED [ 37%]
+testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-1 / 0-True] PASSED [ 37%]
+testing/test_doctest.py::TestDoctests::test_ignored_whitespace PASSED    [ 38%]
+testing/test_doctest.py::TestDoctests::test_non_ignored_whitespace PASSED [ 39%]
+testing/test_doctest.py::TestDoctests::test_ignored_whitespace_glob PASSED [ 39%]
+testing/test_doctest.py::TestDoctests::test_non_ignored_whitespace_glob PASSED [ 40%]
+testing/test_doctest.py::TestDoctests::test_contains_unicode PASSED      [ 40%]
+testing/test_doctest.py::TestDoctests::test_ignore_import_errors_on_doctest PASSED [ 41%]
+testing/test_doctest.py::TestDoctests::test_junit_report_for_doctest PASSED [ 42%]
+testing/test_doctest.py::TestDoctests::test_unicode_doctest PASSED       [ 42%]
+testing/test_doctest.py::TestDoctests::test_unicode_doctest_module PASSED [ 43%]
+testing/test_doctest.py::TestDoctests::test_print_unicode_value PASSED   [ 44%]
+testing/test_doctest.py::TestDoctests::test_reportinfo PASSED            [ 44%]
+testing/test_doctest.py::TestDoctests::test_fixture_doctest_skip_has_line_number PASSED [ 45%]
+testing/test_doctest.py::TestDoctests::test_valid_setup_py PASSED        [ 45%]
+testing/test_doctest.py::TestDoctests::test_main_py_does_not_cause_import_errors PASSED [ 46%]
+testing/test_doctest.py::TestDoctests::test_invalid_setup_py PASSED      [ 47%]
+testing/test_doctest.py::TestDoctests::test_setup_module PASSED          [ 47%]
+testing/test_doctest.py::TestLiterals::test_allow_unicode[ini] PASSED    [ 48%]
+testing/test_doctest.py::TestLiterals::test_allow_unicode[comment] PASSED [ 49%]
+testing/test_doctest.py::TestLiterals::test_allow_bytes[ini] PASSED      [ 49%]
+testing/test_doctest.py::TestLiterals::test_allow_bytes[comment] PASSED  [ 50%]
+testing/test_doctest.py::TestLiterals::test_unicode_string PASSED        [ 50%]
+testing/test_doctest.py::TestLiterals::test_bytes_literal PASSED         [ 51%]
+testing/test_doctest.py::TestLiterals::test_number_precision[ini] PASSED [ 52%]
+testing/test_doctest.py::TestLiterals::test_number_precision[comment] PASSED [ 52%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3.0-3] PASSED [ 53%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3e0-3] PASSED [ 54%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[1e3-1000] PASSED [ 54%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3-3.0] PASSED [ 55%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3.1-3.0] PASSED [ 55%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3.1-3.2] PASSED [ 56%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3.1-4.0] PASSED [ 57%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[8.22e5-810000.0] PASSED [ 57%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[3.0-2.98] PASSED [ 58%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches[1e3-999] PASSED [ 59%]
+testing/test_doctest.py::TestLiterals::test_number_non_matches['3.1416'-'3.14'] XFAIL [ 59%]
+testing/test_doctest.py::TestLiterals::test_number_and_allow_unicode PASSED [ 60%]
+testing/test_doctest.py::TestDoctestSkips::test_one_skipped[text] PASSED [ 60%]
+testing/test_doctest.py::TestDoctestSkips::test_one_skipped[module] PASSED [ 61%]
+testing/test_doctest.py::TestDoctestSkips::test_one_skipped_failed[text] PASSED [ 62%]
+testing/test_doctest.py::TestDoctestSkips::test_one_skipped_failed[module] PASSED [ 62%]
+testing/test_doctest.py::TestDoctestSkips::test_all_skipped[text] PASSED [ 63%]
+testing/test_doctest.py::TestDoctestSkips::test_all_skipped[module] PASSED [ 63%]
+testing/test_doctest.py::TestDoctestSkips::test_vacuous_all_skipped[text] PASSED [ 64%]
+testing/test_doctest.py::TestDoctestSkips::test_vacuous_all_skipped[module] PASSED [ 65%]
+testing/test_doctest.py::TestDoctestSkips::test_continue_on_failure PASSED [ 65%]
+testing/test_doctest.py::TestDoctestSkips::test_skipping_wrapped_test PASSED [ 66%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_doctest_module_session_fixture PASSED [ 67%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_doctest_and_python_fixtures_not_shared PASSED [ 67%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[True-module] PASSED [ 68%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[True-session] PASSED [ 68%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[True-class] PASSED [ 69%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[True-function] PASSED [ 70%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[False-module] PASSED [ 70%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[False-session] PASSED [ 71%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[False-class] PASSED [ 72%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_scopes[False-function] PASSED [ 72%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-True-module] PASSED [ 73%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-True-session] PASSED [ 73%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-True-class] PASSED [ 74%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-True-function] PASSED [ 75%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-False-module] PASSED [ 75%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-False-session] PASSED [ 76%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-False-class] PASSED [ 77%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[True-False-function] PASSED [ 77%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-True-module] PASSED [ 78%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-True-session] PASSED [ 78%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-True-class] PASSED [ 79%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-True-function] PASSED [ 80%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-False-module] PASSED [ 80%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-False-session] PASSED [ 81%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-False-class] PASSED [ 81%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_fixture_module_doctest_scopes[False-False-function] PASSED [ 82%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_request_attributes[module] PASSED [ 83%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_request_attributes[session] PASSED [ 83%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_request_attributes[class] PASSED [ 84%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_request_attributes[function] PASSED [ 85%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_defined_in_same_module[module] PASSED [ 85%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_defined_in_same_module[session] PASSED [ 86%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_defined_in_same_module[class] PASSED [ 86%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_defined_in_same_module[function] PASSED [ 87%]
+testing/test_doctest.py::TestDoctestAutoUseFixtures::test_auto_use_defined_in_same_module[package] PASSED [ 88%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_doctestfile[module] PASSED [ 88%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_doctestfile[session] PASSED [ 89%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_doctestfile[class] PASSED [ 90%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_doctestfile[function] PASSED [ 90%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_pyfile[module] PASSED [ 91%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_pyfile[session] PASSED [ 91%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_pyfile[class] PASSED [ 92%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_pyfile[function] PASSED [ 93%]
+testing/test_doctest.py::TestDoctestNamespaceFixture::test_namespace_fixture_from_rootdir_when_modules_outside_rootdir PASSED [ 93%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_udiff[udiff] PASSED [ 94%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_udiff[UDIFF] PASSED [ 95%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_udiff[uDiFf] PASSED [ 95%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_cdiff PASSED [ 96%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_ndiff PASSED [ 96%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_none_or_only_first_failure[none] PASSED [ 97%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_none_or_only_first_failure[only_first_failure] PASSED [ 98%]
+testing/test_doctest.py::TestDoctestReportingOption::test_doctest_report_invalid PASSED [ 98%]
+testing/test_doctest.py::test_doctest_mock_objects_dont_recurse_missbehaved[mock] PASSED [ 99%]
+testing/test_doctest.py::test_doctest_mock_objects_dont_recurse_missbehaved[unittest.mock] PASSED [100%]
+
+============================================================================================================== FAILURES ==============================================================================================================
+__________________________________________________________________________________ TestDoctests.test_optionflags_restored_after_outcome[False-skip] __________________________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:300: in test_optionflags_restored_after_outcome
+    result.assert_outcomes(
+E   AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 0}
+E     {'passed': 0} != {'passed': 1}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome0
+collected 2 items
+
+test_optionflags_restored_after_outcome.py sF                            [100%]
+
+=================================== FAILURES ===================================
+___________ [doctest] test_optionflags_restored_after_outcome.second ___________
+009 
+010     >>> print("foobar")
+Expected:
+    foo...
+Got:
+    foobar
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome0/test_optionflags_restored_after_outcome.py:10: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_restored_after_outcome.py::test_optionflags_restored_after_outcome.second
+========================= 1 failed, 1 skipped in 0.01s =========================
+_________________________________________________________________________________ TestDoctests.test_optionflags_restored_after_outcome[False-xfail] __________________________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:300: in test_optionflags_restored_after_outcome
+    result.assert_outcomes(
+E   AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 0}
+E     {'passed': 0} != {'passed': 1}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome1
+collected 2 items
+
+test_optionflags_restored_after_outcome.py xF                            [100%]
+
+=================================== FAILURES ===================================
+___________ [doctest] test_optionflags_restored_after_outcome.second ___________
+009 
+010     >>> print("foobar")
+Expected:
+    foo...
+Got:
+    foobar
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome1/test_optionflags_restored_after_outcome.py:10: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_restored_after_outcome.py::test_optionflags_restored_after_outcome.second
+========================= 1 failed, 1 xfailed in 0.16s =========================
+__________________________________________________________________________________ TestDoctests.test_optionflags_restored_after_outcome[True-skip] ___________________________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:300: in test_optionflags_restored_after_outcome
+    result.assert_outcomes(
+E   AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 0}
+E     {'passed': 0} != {'passed': 1}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome2
+collected 2 items
+
+test_optionflags_restored_after_outcome.py sF                            [100%]
+
+=================================== FAILURES ===================================
+___________ [doctest] test_optionflags_restored_after_outcome.second ___________
+009 
+010     >>> print("foobar")
+Expected:
+    foo...
+Got:
+    foobar
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome2/test_optionflags_restored_after_outcome.py:10: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_restored_after_outcome.py::test_optionflags_restored_after_outcome.second
+========================= 1 failed, 1 skipped in 0.01s =========================
+__________________________________________________________________________________ TestDoctests.test_optionflags_restored_after_outcome[True-xfail] __________________________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:300: in test_optionflags_restored_after_outcome
+    result.assert_outcomes(
+E   AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 0}
+E     {'passed': 0} != {'passed': 1}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome3
+collected 2 items
+
+test_optionflags_restored_after_outcome.py xF                            [100%]
+
+=================================== FAILURES ===================================
+___________ [doctest] test_optionflags_restored_after_outcome.second ___________
+009 
+010     >>> print("foobar")
+Expected:
+    foo...
+Got:
+    foobar
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_restored_after_outcome3/test_optionflags_restored_after_outcome.py:10: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_restored_after_outcome.py::test_optionflags_restored_after_outcome.second
+========================= 1 failed, 1 xfailed in 0.14s =========================
+________________________________________________________________________ TestDoctests.test_optionflags_do_not_leak_between_docstrings[enable-number-0.-False] ________________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:762: in test_optionflags_do_not_leak_between_docstrings
+    result.assert_outcomes(failed=2 - passed, passed=passed)
+E   AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 2}
+E     {'passed': 1} != {'passed': 0}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings0
+configfile: tox.ini
+collected 2 items
+
+test_optionflags_do_not_leak_between_docstrings.py F.                    [100%]
+
+=================================== FAILURES ===================================
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.first ________
+002 
+003     >>> 0.  # doctest: +NUMBER
+Expected:
+    2.
+Got:
+    0.0
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings0/test_optionflags_do_not_leak_between_docstrings.py:3: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.first
+========================= 1 failed, 1 passed in 0.01s ==========================
+______________________________________________________________________ TestDoctests.test_optionflags_do_not_leak_between_docstrings[enable-number-1 / 0-False] _______________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:762: in test_optionflags_do_not_leak_between_docstrings
+    result.assert_outcomes(failed=2 - passed, passed=passed)
+E   AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 2}
+E     {'passed': 1} != {'passed': 0}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings2
+configfile: tox.ini
+collected 2 items
+
+test_optionflags_do_not_leak_between_docstrings.py F.                    [100%]
+
+=================================== FAILURES ===================================
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.first ________
+002 
+003     >>> 1 / 0  # doctest: +NUMBER
+UNEXPECTED EXCEPTION: ZeroDivisionError('division by zero')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/doctest.py", line 1368, in __run
+    exec(compile(example.source, filename, "single",
+  File "<doctest test_optionflags_do_not_leak_between_docstrings.first[0]>", line 1, in <module>
+ZeroDivisionError: division by zero
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings2/test_optionflags_do_not_leak_between_docstrings.py:3: UnexpectedException
+=========================== short test summary info ============================
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.first
+========================= 1 failed, 1 passed in 0.01s ==========================
+_______________________________________________________________________ TestDoctests.test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-0.-False] _______________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:762: in test_optionflags_do_not_leak_between_docstrings
+    result.assert_outcomes(failed=2 - passed, passed=passed)
+E   AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 2}
+E     {'passed': 1} != {'passed': 0}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings4
+configfile: tox.ini
+collected 2 items
+
+test_optionflags_do_not_leak_between_docstrings.py F.                    [100%]
+
+=================================== FAILURES ===================================
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.first ________
+002 
+003     >>> 0.  # doctest: +ELLIPSIS
+Expected:
+    2.
+Got:
+    0.0
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings4/test_optionflags_do_not_leak_between_docstrings.py:3: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.first
+========================= 1 failed, 1 passed in 0.01s ==========================
+_____________________________________________________________________ TestDoctests.test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-1 / 0-False] ______________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:762: in test_optionflags_do_not_leak_between_docstrings
+    result.assert_outcomes(failed=2 - passed, passed=passed)
+E   AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 1} != {'failed': 2}
+E     {'passed': 1} != {'passed': 0}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings6
+configfile: tox.ini
+collected 2 items
+
+test_optionflags_do_not_leak_between_docstrings.py F.                    [100%]
+
+=================================== FAILURES ===================================
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.first ________
+002 
+003     >>> 1 / 0  # doctest: +ELLIPSIS
+UNEXPECTED EXCEPTION: ZeroDivisionError('division by zero')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/doctest.py", line 1368, in __run
+    exec(compile(example.source, filename, "single",
+  File "<doctest test_optionflags_do_not_leak_between_docstrings.first[0]>", line 1, in <module>
+ZeroDivisionError: division by zero
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings6/test_optionflags_do_not_leak_between_docstrings.py:3: UnexpectedException
+=========================== short test summary info ============================
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.first
+========================= 1 failed, 1 passed in 0.01s ==========================
+______________________________________________________________________ TestDoctests.test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-0.-False] _______________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:762: in test_optionflags_do_not_leak_between_docstrings
+    result.assert_outcomes(failed=2 - passed, passed=passed)
+E   AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 2} != {'failed': 1}
+E     {'passed': 0} != {'passed': 1}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings8
+configfile: tox.ini
+collected 2 items
+
+test_optionflags_do_not_leak_between_docstrings.py FF                    [100%]
+
+=================================== FAILURES ===================================
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.first ________
+002 
+003     >>> 0.  # doctest: -ELLIPSIS
+Expected:
+    2.
+Got:
+    0.0
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings8/test_optionflags_do_not_leak_between_docstrings.py:3: DocTestFailure
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.second _______
+008 
+009     >>> print("foobar")
+Expected:
+    foo...
+Got:
+    foobar
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings8/test_optionflags_do_not_leak_between_docstrings.py:9: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.first
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.second
+============================== 2 failed in 0.01s ===============================
+_____________________________________________________________________ TestDoctests.test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-1 / 0-False] _____________________________________________________________________
+/tmp/check/pytest-6a9ba0f02f827a54cff6ab4da0dddecd65444ff6/testing/test_doctest.py:762: in test_optionflags_do_not_leak_between_docstrings
+    result.assert_outcomes(failed=2 - passed, passed=passed)
+E   AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'failed': 2} != {'failed': 1}
+E     {'passed': 0} != {'passed': 1}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)...
+E     
+E     ...Full output truncated, use '-vv' to show
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1+lab.6a9ba0f0, pluggy-1.6.0
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings10
+configfile: tox.ini
+collected 2 items
+
+test_optionflags_do_not_leak_between_docstrings.py FF                    [100%]
+
+=================================== FAILURES ===================================
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.first ________
+002 
+003     >>> 1 / 0  # doctest: -ELLIPSIS
+UNEXPECTED EXCEPTION: ZeroDivisionError('division by zero')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/doctest.py", line 1368, in __run
+    exec(compile(example.source, filename, "single",
+  File "<doctest test_optionflags_do_not_leak_between_docstrings.first[0]>", line 1, in <module>
+ZeroDivisionError: division by zero
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings10/test_optionflags_do_not_leak_between_docstrings.py:3: UnexpectedException
+_______ [doctest] test_optionflags_do_not_leak_between_docstrings.second _______
+008 
+009     >>> print("foobar")
+Expected:
+    foo...
+Got:
+    foobar
+
+/tmp/pytest-of-nobody/pytest-0/test_optionflags_do_not_leak_between_docstrings10/test_optionflags_do_not_leak_between_docstrings.py:9: DocTestFailure
+=========================== short test summary info ============================
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.first
+FAILED test_optionflags_do_not_leak_between_docstrings.py::test_optionflags_do_not_leak_between_docstrings.second
+============================== 2 failed in 0.01s ===============================
+====================================================================================================== short test summary info =======================================================================================================
+XFAIL testing/test_doctest.py::TestLiterals::test_number_non_matches['3.1416'-'3.14']
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[False-skip] - AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[False-xfail] - AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[True-skip] - AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_restored_after_outcome[True-xfail] - AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-number-0.-False] - AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-number-1 / 0-False] - AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-0.-False] - AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[enable-ellipsis-1 / 0-False] - AssertionError: assert {'passed': 1,...rors': 0, ...} == {'passed': 0,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-0.-False] - AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+FAILED testing/test_doctest.py::TestDoctests::test_optionflags_do_not_leak_between_docstrings[disable-ellipsis-1 / 0-False] - AssertionError: assert {'passed': 0,...rors': 0, ...} == {'passed': 1,...rors': 0, ...}
+============================================================================================= 10 failed, 150 passed, 1 xfailed in 8.34s ==============================================================================================

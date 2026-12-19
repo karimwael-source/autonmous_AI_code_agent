@@ -1,0 +1,23 @@
+diff --git a/src/_pytest/logging.py b/src/_pytest/logging.py
+--- a/src/_pytest/logging.py
++++ b/src/_pytest/logging.py
+@@ -600,11 +600,15 @@
+ 
+         .. versionadded:: 7.5
+         """
+-        self.handler.addFilter(filter_)
+-        try:
++        already_present = filter_ in self.handler.filters
++        if already_present:
+             yield
+-        finally:
+-            self.handler.removeFilter(filter_)
++        else:
++            try:
++                self.handler.addFilter(filter_)
++                yield
++            finally:
++                self.handler.removeFilter(filter_)
+ 
+ 
+ @fixture
