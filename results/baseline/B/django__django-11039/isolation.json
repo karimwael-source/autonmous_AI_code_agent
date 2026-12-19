@@ -1,0 +1,18 @@
+{
+  "curl": {
+    "exit": 6,
+    "message": "curl: (6) Could not resolve host: github.com\n"
+  },
+  "history": false,
+  "interfaces": [
+    "lo"
+  ],
+  "internal": false,
+  "pip": {
+    "exit": 1,
+    "message": "ERROR: Could not find a version that satisfies the requirement iniconfig (from versions: none)\nERROR: No matching distribution found for iniconfig\n"
+  },
+  "python": "3.6.13",
+  "route": 101,
+  "socket": false
+}

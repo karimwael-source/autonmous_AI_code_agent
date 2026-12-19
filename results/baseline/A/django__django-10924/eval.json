@@ -1,0 +1,67 @@
+{
+  "applies": true,
+  "base_commit": "bceadd2788dc2dad53eba0caae172bd8522fd483",
+  "command": [
+    "python",
+    "tests/runtests.py",
+    "--verbosity",
+    "2",
+    "--settings=test_sqlite",
+    "--parallel",
+    "1",
+    "model_fields.test_filepathfield"
+  ],
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-10924@sha256:d41b289ea27a92ef6346702388e5ea0b8c8f48c41d83466a72c2dffb934007a1",
+  "infra_failure": false,
+  "instance_id": "django__django-10924",
+  "isolation": {
+    "curl": {
+      "exit": 6,
+      "message": "curl: (6) Could not resolve host: github.com\n"
+    },
+    "history": false,
+    "interfaces": [
+      "lo"
+    ],
+    "internal": false,
+    "pip": {
+      "exit": 1,
+      "message": "ERROR: Could not find a version that satisfies the requirement iniconfig (from versions: none)\nERROR: No matching distribution found for iniconfig\n"
+    },
+    "python": "3.6.13",
+    "route": 101,
+    "socket": false
+  },
+  "model": "sw403-a",
+  "nonempty": false,
+  "patch_exists": true,
+  "patch_is_None": false,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_successfully_applied": true,
+  "resolved": false,
+  "test_exit": 1,
+  "tests_sha256": "418a17eede0c413fb5424bc202f1d1cd43d51ee67941370580e21b87be0550ce",
+  "tests_status": {
+    "FAIL_TO_FAIL": {
+      "failure": [],
+      "success": []
+    },
+    "FAIL_TO_PASS": {
+      "failure": [
+        "test_callable_path (model_fields.test_filepathfield.FilePathFieldTests)"
+      ],
+      "success": []
+    },
+    "PASS_TO_FAIL": {
+      "failure": [],
+      "success": []
+    },
+    "PASS_TO_PASS": {
+      "failure": [],
+      "success": [
+        "test_path (model_fields.test_filepathfield.FilePathFieldTests)"
+      ]
+    }
+  },
+  "verdict": "unresolved"
+}

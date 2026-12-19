@@ -1,0 +1,95 @@
+{
+  "applies": true,
+  "base_commit": "7c4f3965098baad2396e24501e09237425a7bd6f",
+  "command": [
+    "python",
+    "tests/runtests.py",
+    "--verbosity",
+    "2",
+    "--settings=test_sqlite",
+    "--parallel",
+    "1",
+    "messages_tests.test_cookie"
+  ],
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-15347@sha256:c90ab7fcf5ac73b92a57c5385514f6997ccf8cb3baf938b820421b11092a7eb2",
+  "infra_failure": false,
+  "instance_id": "django__django-15347",
+  "isolation": {
+    "curl": {
+      "exit": 6,
+      "message": "curl: (6) Could not resolve host: github.com\n"
+    },
+    "history": false,
+    "interfaces": [
+      "lo"
+    ],
+    "internal": false,
+    "pip": {
+      "exit": 1,
+      "message": "ERROR: Could not find a version that satisfies the requirement iniconfig (from versions: none)\nERROR: No matching distribution found for iniconfig\n"
+    },
+    "python": "3.9.20",
+    "route": 101,
+    "socket": false
+  },
+  "model": "sw403-b",
+  "nonempty": false,
+  "patch_exists": true,
+  "patch_is_None": false,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_successfully_applied": true,
+  "resolved": false,
+  "test_exit": 1,
+  "tests_sha256": "a7b2afc06b0c68f066247af50c3078dc76afba8b30cb2c90d6ac5a5533191e14",
+  "tests_status": {
+    "FAIL_TO_FAIL": {
+      "failure": [],
+      "success": []
+    },
+    "FAIL_TO_PASS": {
+      "failure": [
+        "A message's extra_tags attribute is correctly preserved when retrieved"
+      ],
+      "success": []
+    },
+    "PASS_TO_FAIL": {
+      "failure": [],
+      "success": []
+    },
+    "PASS_TO_PASS": {
+      "failure": [],
+      "success": [
+        "test_add (messages_tests.test_cookie.CookieTests)",
+        "test_add_lazy_translation (messages_tests.test_cookie.CookieTests)",
+        "test_add_update (messages_tests.test_cookie.CookieTests)",
+        "test_context_processor_message_levels (messages_tests.test_cookie.CookieTests)",
+        "CookieStorage honors SESSION_COOKIE_DOMAIN, SESSION_COOKIE_SECURE, and",
+        "test_custom_tags (messages_tests.test_cookie.CookieTests)",
+        "test_default_level (messages_tests.test_cookie.CookieTests)",
+        "test_existing_add (messages_tests.test_cookie.CookieTests)",
+        "test_existing_add_read_update (messages_tests.test_cookie.CookieTests)",
+        "Reading the existing storage doesn't cause the data to be lost.",
+        "test_existing_read_add_update (messages_tests.test_cookie.CookieTests)",
+        "With the message middleware enabled, messages are properly stored and",
+        "test_get (messages_tests.test_cookie.CookieTests)",
+        "test_get_bad_cookie (messages_tests.test_cookie.CookieTests)",
+        "test_high_level (messages_tests.test_cookie.CookieTests)",
+        "A complex nested data structure containing Message",
+        "test_level_tag (messages_tests.test_cookie.CookieTests)",
+        "test_low_level (messages_tests.test_cookie.CookieTests)",
+        "If the data exceeds what is allowed in a cookie, older messages are",
+        "test_message_rfc6265 (messages_tests.test_cookie.CookieTests)",
+        "When the middleware is disabled, an exception is raised when one",
+        "When the middleware is disabled, an exception is not raised",
+        "Messages persist properly when multiple POSTs are made before a GET.",
+        "test_no_update (messages_tests.test_cookie.CookieTests)",
+        "test_repr (messages_tests.test_cookie.CookieTests)",
+        "A message containing SafeData is keeping its safe status when",
+        "test_settings_level (messages_tests.test_cookie.CookieTests)",
+        "test_tags (messages_tests.test_cookie.CookieTests)",
+        "test_with_template_response (messages_tests.test_cookie.CookieTests)"
+      ]
+    }
+  },
+  "verdict": "unresolved"
+}

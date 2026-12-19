@@ -1,0 +1,21 @@
+{
+  "base_commit": "6a30f9e5764d106ce5a37e5bb706e797d46e318f",
+  "call_count": 2,
+  "config_sha256": "a1d27ce437d2653c9fd016df55ecb27a5d20dd4362add579f6b886756da2b122",
+  "digest": "08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d",
+  "elapsed_seconds": 720.1101,
+  "event_count": 4,
+  "image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "infra_failure": false,
+  "instance_id": "pytest-14189",
+  "model": "B",
+  "modelfile_sha256": "c8f0ed2d113693872b1cefd62b7a4698c765980a412c71331bc3958831ee52eb",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase": "baseline",
+  "prompt_sha256": "c4f437afcefe3b23509ff9d5c92552e1a3ebffce94b267d3770cd56556cd8289",
+  "smoke": false,
+  "started_utc": "2026-12-18T16:25:25.059485+00:00",
+  "stop_reason": "timeout",
+  "tag": "sw403-b",
+  "worker_sha256": "e2e2566be17782ae2fcca9395bd716d783872cd87d20e8d424be792c57c5efce"
+}

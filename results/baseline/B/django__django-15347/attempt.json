@@ -1,0 +1,21 @@
+{
+  "base_commit": "7c4f3965098baad2396e24501e09237425a7bd6f",
+  "call_count": 2,
+  "config_sha256": "a1d27ce437d2653c9fd016df55ecb27a5d20dd4362add579f6b886756da2b122",
+  "digest": "08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d",
+  "elapsed_seconds": 720.1237,
+  "event_count": 4,
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-15347@sha256:c90ab7fcf5ac73b92a57c5385514f6997ccf8cb3baf938b820421b11092a7eb2",
+  "infra_failure": false,
+  "instance_id": "django__django-15347",
+  "model": "B",
+  "modelfile_sha256": "c8f0ed2d113693872b1cefd62b7a4698c765980a412c71331bc3958831ee52eb",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase": "baseline",
+  "prompt_sha256": "5370589f1c868ff26fda4d4e9a0b44eee3e4021db7065c5d26a35deeda54895e",
+  "smoke": false,
+  "started_utc": "2026-12-18T17:19:46.107127+00:00",
+  "stop_reason": "timeout",
+  "tag": "sw403-b",
+  "worker_sha256": "e2e2566be17782ae2fcca9395bd716d783872cd87d20e8d424be792c57c5efce"
+}

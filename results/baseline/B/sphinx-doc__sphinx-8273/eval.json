@@ -1,0 +1,68 @@
+{
+  "applies": true,
+  "base_commit": "88b81a06eb635a1596617f8971fa97a84c069e93",
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "-rA",
+    "-v",
+    "--color=no",
+    "tests/test_build_manpage.py"
+  ],
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8273@sha256:1a24d35093ca84da7e202e76c38859438281b3808936ad87d78404ad9114c739",
+  "infra_failure": false,
+  "instance_id": "sphinx-doc__sphinx-8273",
+  "isolation": {
+    "curl": {
+      "exit": 6,
+      "message": "curl: (6) Could not resolve host: github.com\n"
+    },
+    "history": false,
+    "interfaces": [
+      "lo"
+    ],
+    "internal": false,
+    "pip": {
+      "exit": 1,
+      "message": "ERROR: Could not find a version that satisfies the requirement iniconfig (from versions: none)\nERROR: No matching distribution found for iniconfig\n"
+    },
+    "python": "3.9.20",
+    "route": 101,
+    "socket": false
+  },
+  "model": "sw403-b",
+  "nonempty": false,
+  "patch_exists": true,
+  "patch_is_None": false,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_successfully_applied": true,
+  "resolved": false,
+  "test_exit": 1,
+  "tests_sha256": "b03c9c745d00a090eda6b875f3ab1a6ecb339b5e4c2ea0a3b04c12cc42508bfa",
+  "tests_status": {
+    "FAIL_TO_FAIL": {
+      "failure": [],
+      "success": []
+    },
+    "FAIL_TO_PASS": {
+      "failure": [
+        "tests/test_build_manpage.py::test_man_make_section_directory"
+      ],
+      "success": []
+    },
+    "PASS_TO_FAIL": {
+      "failure": [],
+      "success": []
+    },
+    "PASS_TO_PASS": {
+      "failure": [],
+      "success": [
+        "tests/test_build_manpage.py::test_all",
+        "tests/test_build_manpage.py::test_default_man_pages",
+        "tests/test_build_manpage.py::test_rubric"
+      ]
+    }
+  },
+  "verdict": "unresolved"
+}
