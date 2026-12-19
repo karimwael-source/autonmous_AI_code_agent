@@ -1,0 +1,25 @@
+phase,model,issue,track,verdict,resolved,stop,seconds,events,steps,terminal_steps,calls,usage_calls,known_prompt_tokens,prompt_tokens,known_completion_tokens,completion_tokens,nonempty,applies,localized,reproduction,infra,cause,fires,digest
+baseline,A,pytest-15605,live,unresolved,0,timeout,720.3604,4,0,0,2,1,1355,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,pytest-9582,live,unresolved,0,timeout,720.1243,4,0,0,2,1,1595,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,pytest-9924,live,unresolved,0,timeout,720.0903,4,0,0,2,1,1532,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,pytest-14189,live,unresolved,0,timeout,720.0951,4,0,0,2,1,1390,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,django__django-10924,bench,unresolved,0,timeout,720.1984,4,0,0,2,1,1067,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,sphinx-doc__sphinx-8273,bench,unresolved,0,timeout,720.1976,4,0,0,2,1,1112,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,django__django-11039,bench,unresolved,0,timeout,720.0126,4,0,0,2,2,2193,2193,1560,1560,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,A,django__django-15347,bench,unresolved,0,timeout,720.1039,4,0,0,2,1,1182,,1024,,0,1,0.0,0,0,empty at output limit,0,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+baseline,B,pytest-15605,live,unresolved,0,timeout,720.111,4,0,0,2,1,1355,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,pytest-9582,live,unresolved,0,timeout,720.0253,4,0,0,2,1,1595,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,pytest-9924,live,unresolved,0,timeout,720.1336,4,0,0,2,1,1532,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,pytest-14189,live,unresolved,0,timeout,720.1101,4,0,0,2,1,1390,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,django__django-10924,bench,unresolved,0,timeout,720.1228,4,0,0,2,1,1067,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,sphinx-doc__sphinx-8273,bench,unresolved,0,timeout,720.123,4,0,0,2,1,1112,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,django__django-11039,bench,unresolved,0,timeout,720.1434,4,0,0,2,1,1080,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+baseline,B,django__django-15347,bench,unresolved,0,timeout,720.1237,4,0,0,2,1,1182,,1024,,0,1,0.0,0,0,empty at output limit,0,08a0c757765d1cca77635efb5887e64ca485fd3b0e985e977c0981439f70ae3d
+intervention,A,pytest-15605,live,unresolved,0,timeout,720.1206,10,4,4,5,4,8653,,188,,0,1,0.0,0,0,timeout after action,5,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,pytest-9582,live,unresolved,0,iteration_cap,409.3113,19,8,8,8,8,17348,17348,371,371,1,1,0.0,0,0,environment error,8,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,pytest-9924,live,unresolved,0,timeout,720.0504,12,5,5,6,5,15322,,257,,0,1,0.0,0,0,timeout after action,6,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,pytest-14189,live,unresolved,0,timeout,720.8961,4,1,1,2,1,1396,,146,,1,1,0.0,0,0,environment error,2,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,django__django-10924,bench,unresolved,0,timeout,720.0144,3,0,0,1,1,1073,1073,46,46,0,1,0.0,0,0,timeout before first terminal action,1,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,sphinx-doc__sphinx-8273,bench,unresolved,0,finish,391.3855,6,2,1,2,2,2313,2313,116,116,0,1,0.0,0,0,early give-up,2,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,django__django-11039,bench,unresolved,0,timeout,720.4024,4,1,1,2,1,1086,,51,,0,1,0.0,0,0,timeout after action,2,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1
+intervention,A,django__django-15347,bench,unresolved,0,error,528.1126,11,4,4,5,5,10921,10921,292,292,0,1,0.0,0,0,empty reply,5,298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1

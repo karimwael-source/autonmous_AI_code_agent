@@ -1,0 +1,1 @@
+{"index": 1, "fired": true, "rules": ["budget"], "upstream": [{"reasoning_effort": "none", "messages": 2}], "error": "HTTPError", "elapsed_seconds": 56.9845}
