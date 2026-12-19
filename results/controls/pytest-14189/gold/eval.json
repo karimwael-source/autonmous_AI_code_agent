@@ -1,0 +1,115 @@
+{
+  "applies": true,
+  "base_commit": "6a30f9e5764d106ce5a37e5bb706e797d46e318f",
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "-v",
+    "-ra",
+    "--tb=short",
+    "--color=no",
+    "testing/logging/test_fixture.py"
+  ],
+  "image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "instance_id": "pytest-14189",
+  "isolation": {
+    "curl": {
+      "exit": 127,
+      "message": "OCI runtime exec failed: exec failed: unable to start container process: exec: \"curl\": executable file not found in $PATH\r\n"
+    },
+    "history": false,
+    "interfaces": [
+      "lo"
+    ],
+    "internal": false,
+    "pip": {
+      "exit": 1,
+      "message": "ERROR: Could not find a version that satisfies the requirement iniconfig (from versions: none)\nERROR: No matching distribution found for iniconfig\n"
+    },
+    "python": "3.12.16",
+    "route": 101,
+    "socket": false
+  },
+  "model": "gold",
+  "nonempty": true,
+  "observed": {
+    "testing/logging/test_fixture.py::test_can_capture_non_propagating_logger": "PASSED",
+    "testing/logging/test_fixture.py::test_can_override_global_log_level": "PASSED",
+    "testing/logging/test_fixture.py::test_captures_despite_exception": "PASSED",
+    "testing/logging/test_fixture.py::test_captures_for_all_stages": "PASSED",
+    "testing/logging/test_fixture.py::test_change_disabled_level_undo": "PASSED",
+    "testing/logging/test_fixture.py::test_change_level": "PASSED",
+    "testing/logging/test_fixture.py::test_change_level_logging_disabled": "PASSED",
+    "testing/logging/test_fixture.py::test_change_level_undo": "PASSED",
+    "testing/logging/test_fixture.py::test_change_level_undoes_handler_level": "PASSED",
+    "testing/logging/test_fixture.py::test_clear": "PASSED",
+    "testing/logging/test_fixture.py::test_clear_for_call_stage": "PASSED",
+    "testing/logging/test_fixture.py::test_fixture_help": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[CRITICAL-40]": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[DEBUG-0]": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[ERROR-30]": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[INFO-10]": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTSET-0]": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTVALIDLEVEL-0]": "PASSED",
+    "testing/logging/test_fixture.py::test_force_enable_logging_level_string[WARNING-20]": "PASSED",
+    "testing/logging/test_fixture.py::test_ini_controls_global_log_level": "PASSED",
+    "testing/logging/test_fixture.py::test_log_access": "PASSED",
+    "testing/logging/test_fixture.py::test_log_report_captures_according_to_config_option_upon_failure": "PASSED",
+    "testing/logging/test_fixture.py::test_messages": "PASSED",
+    "testing/logging/test_fixture.py::test_record_tuples": "PASSED",
+    "testing/logging/test_fixture.py::test_unicode": "PASSED",
+    "testing/logging/test_fixture.py::test_with_statement_at_level": "PASSED",
+    "testing/logging/test_fixture.py::test_with_statement_at_level_logging_disabled": "PASSED",
+    "testing/logging/test_fixture.py::test_with_statement_filtering": "PASSED",
+    "testing/logging/test_fixture.py::test_with_statement_filtering_already_present": "PASSED",
+    "testing/logging/test_fixture.py::test_with_statement_nested_filtering": "PASSED"
+  },
+  "patch_sha256": "c895643070e0dd63033f1be5fbc206ad4d44cd8bc24ff29a0a9f161fff8b1c05",
+  "resolved": true,
+  "test_exit": 0,
+  "tests_sha256": "ed2ea44b272d58d1f96fe9bb30e1d0ddf596372d8487d2dfa45db544d50182c0",
+  "tests_status": {
+    "FAIL_TO_PASS": {
+      "failure": [],
+      "success": [
+        "testing/logging/test_fixture.py::test_with_statement_filtering_already_present",
+        "testing/logging/test_fixture.py::test_with_statement_nested_filtering"
+      ]
+    },
+    "PASS_TO_PASS": {
+      "failure": [],
+      "success": [
+        "testing/logging/test_fixture.py::test_can_capture_non_propagating_logger",
+        "testing/logging/test_fixture.py::test_can_override_global_log_level",
+        "testing/logging/test_fixture.py::test_captures_despite_exception",
+        "testing/logging/test_fixture.py::test_captures_for_all_stages",
+        "testing/logging/test_fixture.py::test_change_disabled_level_undo",
+        "testing/logging/test_fixture.py::test_change_level",
+        "testing/logging/test_fixture.py::test_change_level_logging_disabled",
+        "testing/logging/test_fixture.py::test_change_level_undo",
+        "testing/logging/test_fixture.py::test_change_level_undoes_handler_level",
+        "testing/logging/test_fixture.py::test_clear",
+        "testing/logging/test_fixture.py::test_clear_for_call_stage",
+        "testing/logging/test_fixture.py::test_fixture_help",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[CRITICAL-40]",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[DEBUG-0]",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[ERROR-30]",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[INFO-10]",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTSET-0]",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[NOTVALIDLEVEL-0]",
+        "testing/logging/test_fixture.py::test_force_enable_logging_level_string[WARNING-20]",
+        "testing/logging/test_fixture.py::test_ini_controls_global_log_level",
+        "testing/logging/test_fixture.py::test_log_access",
+        "testing/logging/test_fixture.py::test_log_report_captures_according_to_config_option_upon_failure",
+        "testing/logging/test_fixture.py::test_messages",
+        "testing/logging/test_fixture.py::test_record_tuples",
+        "testing/logging/test_fixture.py::test_unicode",
+        "testing/logging/test_fixture.py::test_with_statement_at_level",
+        "testing/logging/test_fixture.py::test_with_statement_at_level_logging_disabled",
+        "testing/logging/test_fixture.py::test_with_statement_filtering"
+      ]
+    }
+  },
+  "verdict": "resolved"
+}

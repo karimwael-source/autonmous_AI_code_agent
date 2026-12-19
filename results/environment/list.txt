@@ -1,0 +1,5 @@
+NAME              ID              SIZE      MODIFIED    
+sw403-b:latest    08a0c757765d    2.5 GB    8 hours ago    
+sw403-a:latest    298c3608ca74    5.2 GB    8 hours ago    
+qwen3:4b          359d7dd4bcda    2.5 GB    8 hours ago    
+qwen3:8b          500a1f067a9f    5.2 GB    9 hours ago    

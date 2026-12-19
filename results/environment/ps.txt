@@ -1,0 +1,2 @@
+NAME              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+sw403-b:latest    08a0c757765d    5.1 GB    100% CPU     16384      llamacpp    4 minutes from now    
