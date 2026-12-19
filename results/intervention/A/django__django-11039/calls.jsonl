@@ -1,0 +1,2 @@
+{"index": 1, "after_event": 1, "usage": {"prompt_tokens": 1086, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens": 51, "total_tokens": 1137}, "finish_reason": "tool_calls", "empty": false, "elapsed_seconds": 500.953}
+{"index": 2, "after_event": 3, "error": "TimeoutError", "elapsed_seconds": 215.423}

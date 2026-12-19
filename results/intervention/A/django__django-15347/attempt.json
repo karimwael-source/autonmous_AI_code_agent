@@ -1,0 +1,22 @@
+{
+  "base_commit": "7c4f3965098baad2396e24501e09237425a7bd6f",
+  "call_count": 5,
+  "config_sha256": "a1d27ce437d2653c9fd016df55ecb27a5d20dd4362add579f6b886756da2b122",
+  "digest": "298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1",
+  "elapsed_seconds": 528.1126,
+  "error": "SDK exited during the attempt. Inspect sdk.log",
+  "event_count": 11,
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-15347@sha256:c90ab7fcf5ac73b92a57c5385514f6997ccf8cb3baf938b820421b11092a7eb2",
+  "infra_failure": false,
+  "instance_id": "django__django-15347",
+  "model": "A",
+  "modelfile_sha256": "1ec2d65721349e3a52c84136b37019cce2dcbc353f243fb33f3c7c6cbf22bc7b",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase": "intervention",
+  "prompt_sha256": "5370589f1c868ff26fda4d4e9a0b44eee3e4021db7065c5d26a35deeda54895e",
+  "smoke": false,
+  "started_utc": "2026-12-19T00:39:48.936898+00:00",
+  "stop_reason": "error",
+  "tag": "sw403-a",
+  "worker_sha256": "e2e2566be17782ae2fcca9395bd716d783872cd87d20e8d424be792c57c5efce"
+}

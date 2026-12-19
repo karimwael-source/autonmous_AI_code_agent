@@ -1,0 +1,5 @@
+{"index": 1, "after_event": 1, "usage": {"prompt_tokens": 1361, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens": 48, "total_tokens": 1409}, "finish_reason": "tool_calls", "empty": false, "elapsed_seconds": 386.9686}
+{"index": 2, "after_event": 3, "usage": {"prompt_tokens": 1451, "prompt_tokens_details": {"cached_tokens": 1357}, "completion_tokens": 44, "total_tokens": 1495}, "finish_reason": "tool_calls", "empty": false, "elapsed_seconds": 25.6278}
+{"index": 3, "after_event": 5, "usage": {"prompt_tokens": 1542, "prompt_tokens_details": {"cached_tokens": 1447}, "completion_tokens": 47, "total_tokens": 1589}, "finish_reason": "tool_calls", "empty": false, "elapsed_seconds": 28.3428}
+{"index": 4, "after_event": 7, "usage": {"prompt_tokens": 4299, "prompt_tokens_details": {"cached_tokens": 1538}, "completion_tokens": 49, "total_tokens": 4348}, "finish_reason": "tool_calls", "empty": false, "elapsed_seconds": 232.5154}
+{"index": 5, "after_event": 9, "error": "TimeoutError", "elapsed_seconds": 41.4034}

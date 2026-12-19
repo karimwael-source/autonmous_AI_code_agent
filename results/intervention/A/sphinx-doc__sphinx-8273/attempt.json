@@ -1,0 +1,22 @@
+{
+  "base_commit": "88b81a06eb635a1596617f8971fa97a84c069e93",
+  "call_count": 2,
+  "config_sha256": "a1d27ce437d2653c9fd016df55ecb27a5d20dd4362add579f6b886756da2b122",
+  "digest": "298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1",
+  "elapsed_seconds": 391.3855,
+  "event_count": 6,
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8273@sha256:1a24d35093ca84da7e202e76c38859438281b3808936ad87d78404ad9114c739",
+  "infra_failure": false,
+  "instance_id": "sphinx-doc__sphinx-8273",
+  "model": "A",
+  "modelfile_sha256": "1ec2d65721349e3a52c84136b37019cce2dcbc353f243fb33f3c7c6cbf22bc7b",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase": "intervention",
+  "prompt_sha256": "c63e79c877ce61e4cddf038732ad39441669750070e821125b28b056294693db",
+  "sdk_status": "ConversationExecutionStatus.FINISHED",
+  "smoke": false,
+  "started_utc": "2026-12-18T23:51:53.587554+00:00",
+  "stop_reason": "finish",
+  "tag": "sw403-a",
+  "worker_sha256": "e2e2566be17782ae2fcca9395bd716d783872cd87d20e8d424be792c57c5efce"
+}

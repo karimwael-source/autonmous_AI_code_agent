@@ -1,0 +1,347 @@
+======================================================================================================== test session starts =========================================================================================================
+platform linux -- Python 3.12.16, pytest-9.2.0+lab.13a3085e, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /testbed
+configfile: pyproject.toml
+collecting ... collected 205 items
+
+testing/python/approx.py::TestApprox::test_error_messages_native_dtypes PASSED [  0%]
+testing/python/approx.py::TestApprox::test_error_messages_numpy_dtypes PASSED [  0%]
+testing/python/approx.py::TestApprox::test_error_messages_invalid_args PASSED [  1%]
+testing/python/approx.py::TestApprox::test_error_messages_with_different_verbosity PASSED [  1%]
+testing/python/approx.py::TestApprox::test_repr_string PASSED            [  2%]
+testing/python/approx.py::TestApprox::test_repr_complex_numbers PASSED   [  2%]
+testing/python/approx.py::TestApprox::test_repr_nd_array[5.0-approx(5.0 \xb1 5.0e-06)] PASSED [  3%]
+testing/python/approx.py::TestApprox::test_repr_nd_array[value1-approx([5.0 \xb1 5.0e-06])] PASSED [  3%]
+testing/python/approx.py::TestApprox::test_repr_nd_array[value2-approx([[5.0 \xb1 5.0e-06]])] PASSED [  4%]
+testing/python/approx.py::TestApprox::test_repr_nd_array[value3-approx([[5.0 \xb1 5.0e-06, 6.0 \xb1 6.0e-06]])] PASSED [  4%]
+testing/python/approx.py::TestApprox::test_repr_nd_array[value4-approx([[5.0 \xb1 5.0e-06], [6.0 \xb1 6.0e-06]])] PASSED [  5%]
+testing/python/approx.py::TestApprox::test_bool PASSED                   [  5%]
+testing/python/approx.py::TestApprox::test_mixed_sequence PASSED         [  6%]
+testing/python/approx.py::TestApprox::test_operator_overloading PASSED   [  6%]
+testing/python/approx.py::TestApprox::test_exactly_equal PASSED          [  7%]
+testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[1-True-1] FAILED [  7%]
+testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[1-True--1] FAILED [  8%]
+testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[3-False-1] FAILED [  8%]
+testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[3-False--1] FAILED [  9%]
+testing/python/approx.py::TestApprox::test_opposite_sign PASSED          [  9%]
+testing/python/approx.py::TestApprox::test_zero_tolerance PASSED         [ 10%]
+testing/python/approx.py::TestApprox::test_negative_tolerance[-1e+100-None] PASSED [ 10%]
+testing/python/approx.py::TestApprox::test_negative_tolerance[None--1e+100] PASSED [ 11%]
+testing/python/approx.py::TestApprox::test_negative_tolerance[1e+100--1e+100] PASSED [ 11%]
+testing/python/approx.py::TestApprox::test_negative_tolerance[-1e+100-1e+100] PASSED [ 12%]
+testing/python/approx.py::TestApprox::test_negative_tolerance[-1e+100--1e+100] PASSED [ 12%]
+testing/python/approx.py::TestApprox::test_negative_tolerance_message PASSED [ 13%]
+testing/python/approx.py::TestApprox::test_inf_tolerance PASSED          [ 13%]
+testing/python/approx.py::TestApprox::test_inf_tolerance_expecting_zero PASSED [ 14%]
+testing/python/approx.py::TestApprox::test_nan_tolerance PASSED          [ 14%]
+testing/python/approx.py::TestApprox::test_reasonable_defaults PASSED    [ 15%]
+testing/python/approx.py::TestApprox::test_default_tolerances PASSED     [ 15%]
+testing/python/approx.py::TestApprox::test_custom_tolerances PASSED      [ 16%]
+testing/python/approx.py::TestApprox::test_relative_tolerance PASSED     [ 16%]
+testing/python/approx.py::TestApprox::test_absolute_tolerance PASSED     [ 17%]
+testing/python/approx.py::TestApprox::test_expecting_zero PASSED         [ 17%]
+testing/python/approx.py::TestApprox::test_expecting_inf PASSED          [ 18%]
+testing/python/approx.py::TestApprox::test_expecting_nan PASSED          [ 18%]
+testing/python/approx.py::TestApprox::test_int PASSED                    [ 19%]
+testing/python/approx.py::TestApprox::test_decimal PASSED                [ 19%]
+testing/python/approx.py::TestApprox::test_decimal_outside_float_range PASSED [ 20%]
+testing/python/approx.py::TestApprox::test_fraction PASSED               [ 20%]
+testing/python/approx.py::TestApprox::test_complex PASSED                [ 20%]
+testing/python/approx.py::TestApprox::test_expecting_bool PASSED         [ 21%]
+testing/python/approx.py::TestApprox::test_expecting_bool_numpy PASSED   [ 21%]
+testing/python/approx.py::TestApprox::test_list PASSED                   [ 22%]
+testing/python/approx.py::TestApprox::test_list_decimal PASSED           [ 22%]
+testing/python/approx.py::TestApprox::test_list_wrong_len PASSED         [ 23%]
+testing/python/approx.py::TestApprox::test_tuple PASSED                  [ 23%]
+testing/python/approx.py::TestApprox::test_tuple_wrong_len PASSED        [ 24%]
+testing/python/approx.py::TestApprox::test_tuple_vs_other PASSED         [ 24%]
+testing/python/approx.py::TestApprox::test_dict PASSED                   [ 25%]
+testing/python/approx.py::TestApprox::test_dict_decimal PASSED           [ 25%]
+testing/python/approx.py::TestApprox::test_dict_wrong_len PASSED         [ 26%]
+testing/python/approx.py::TestApprox::test_dict_nonnumeric PASSED        [ 26%]
+testing/python/approx.py::TestApprox::test_dict_vs_other PASSED          [ 27%]
+testing/python/approx.py::TestApprox::test_dict_for_div_by_zero PASSED   [ 27%]
+testing/python/approx.py::TestApprox::test_dict_differing_lengths PASSED [ 28%]
+testing/python/approx.py::TestApprox::test_numpy_array PASSED            [ 28%]
+testing/python/approx.py::TestApprox::test_numpy_tolerance_args PASSED   [ 29%]
+testing/python/approx.py::TestApprox::test_numpy_expecting_nan PASSED    [ 29%]
+testing/python/approx.py::TestApprox::test_numpy_expecting_inf PASSED    [ 30%]
+testing/python/approx.py::TestApprox::test_numpy_actual_not_convertible PASSED [ 30%]
+testing/python/approx.py::TestApprox::test_numpy_array_wrong_shape PASSED [ 31%]
+testing/python/approx.py::TestApprox::test_numpy_object_dtype[decimal] PASSED [ 31%]
+testing/python/approx.py::TestApprox::test_numpy_object_dtype[float] PASSED [ 32%]
+testing/python/approx.py::TestApprox::test_numpy_object_dtype[fraction] PASSED [ 32%]
+testing/python/approx.py::TestApprox::test_numpy_array_implicit_conversion PASSED [ 33%]
+testing/python/approx.py::TestApprox::test_custom_array_unimplemented_flat[42] PASSED [ 33%]
+testing/python/approx.py::TestApprox::test_custom_array_unimplemented_flat[values1] PASSED [ 34%]
+testing/python/approx.py::TestApprox::test_custom_array_unimplemented_flat[values2] PASSED [ 34%]
+testing/python/approx.py::TestApprox::test_numpy_array_protocol PASSED   [ 35%]
+testing/python/approx.py::TestApprox::test_doctests PASSED               [ 35%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[nested-list] PASSED [ 36%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[list-of-tuple] PASSED [ 36%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[list-of-set] PASSED [ 37%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[list-of-dict] PASSED [ 37%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[tuple-of-dict] PASSED [ 38%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[nested-dict] PASSED [ 38%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[dict-of-list] PASSED [ 39%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[dict-of-tuple] PASSED [ 39%]
+testing/python/approx.py::TestApprox::test_expected_value_type_error[dict-of-set] PASSED [ 40%]
+testing/python/approx.py::TestApprox::test_mixed_nested_containers_raise_instead_of_comparing_unequal[list-of-dict] PASSED [ 40%]
+testing/python/approx.py::TestApprox::test_mixed_nested_containers_raise_instead_of_comparing_unequal[dict-of-list] PASSED [ 40%]
+testing/python/approx.py::TestApprox::test_mixed_nested_containers_raise_instead_of_comparing_unequal[list-of-tuple] PASSED [ 41%]
+testing/python/approx.py::TestApprox::test_mixed_nested_containers_raise_instead_of_comparing_unequal[tuple-of-set] PASSED [ 41%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[default-None] PASSED [ 42%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[default-string] PASSED [ 42%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[default-nested-str] PASSED [ 43%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[default-dict-with-string] PASSED [ 43%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[default-nested-bytes] PASSED [ 44%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[default-dict-with-bytes] PASSED [ 44%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-None] PASSED [ 45%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-string] PASSED [ 45%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-nested-str] PASSED [ 46%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-dict-with-string] PASSED [ 46%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-nested-bytes] PASSED [ 47%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-dict-with-bytes] PASSED [ 47%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[abs-None] PASSED [ 48%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[abs-string] PASSED [ 48%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[abs-nested-str] PASSED [ 49%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[abs-dict-with-string] PASSED [ 49%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[abs-nested-bytes] PASSED [ 50%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[abs-dict-with-bytes] PASSED [ 50%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-abs-None] PASSED [ 51%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-abs-string] PASSED [ 51%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-abs-nested-str] PASSED [ 52%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-abs-dict-with-string] PASSED [ 52%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-abs-nested-bytes] PASSED [ 53%]
+testing/python/approx.py::TestApprox::test_nonnumeric_okay_if_equal[rel-abs-dict-with-bytes] PASSED [ 53%]
+testing/python/approx.py::TestApprox::test_mixed_nonnumeric_with_explicit_rel PASSED [ 54%]
+testing/python/approx.py::TestApprox::test_nonnumeric_false_if_unequal[string] PASSED [ 54%]
+testing/python/approx.py::TestApprox::test_nonnumeric_false_if_unequal[nested-str] PASSED [ 55%]
+testing/python/approx.py::TestApprox::test_nonnumeric_false_if_unequal[dict-with-string] PASSED [ 55%]
+testing/python/approx.py::TestApprox::test_nonnumeric_dict_repr PASSED   [ 56%]
+testing/python/approx.py::TestApprox::test_nonnumeric_list_repr PASSED   [ 56%]
+testing/python/approx.py::TestApprox::test_comparison_operator_type_error[<=] PASSED [ 57%]
+testing/python/approx.py::TestApprox::test_comparison_operator_type_error[<] PASSED [ 57%]
+testing/python/approx.py::TestApprox::test_comparison_operator_type_error[>=] PASSED [ 58%]
+testing/python/approx.py::TestApprox::test_comparison_operator_type_error[>] PASSED [ 58%]
+testing/python/approx.py::TestApprox::test_numpy_array_with_scalar PASSED [ 59%]
+testing/python/approx.py::TestApprox::test_numpy_scalar_with_array PASSED [ 59%]
+testing/python/approx.py::TestApprox::test_generic_ordered_sequence PASSED [ 60%]
+testing/python/approx.py::TestApprox::test_decimal_approx_repr PASSED    [ 60%]
+testing/python/approx.py::TestApprox::test_decimal_approx_float_rel PASSED [ 60%]
+testing/python/approx.py::TestApprox::test_decimal_approx_float_abs PASSED [ 61%]
+testing/python/approx.py::TestApprox::test_inexact_float_tolerance_warns[scalar-rel] PASSED [ 61%]
+testing/python/approx.py::TestApprox::test_inexact_float_tolerance_warns[scalar-abs] PASSED [ 62%]
+testing/python/approx.py::TestApprox::test_inexact_float_tolerance_warns[sequence] PASSED [ 62%]
+testing/python/approx.py::TestApprox::test_inexact_float_tolerance_warns[mapping] PASSED [ 63%]
+testing/python/approx.py::TestApprox::test_exact_tolerance_does_not_warn[float-expected] PASSED [ 63%]
+testing/python/approx.py::TestApprox::test_exact_tolerance_does_not_warn[float-sequence] PASSED [ 64%]
+testing/python/approx.py::TestApprox::test_exact_tolerance_does_not_warn[no-tolerance] PASSED [ 64%]
+testing/python/approx.py::TestApprox::test_exact_tolerance_does_not_warn[decimal-rel] PASSED [ 65%]
+testing/python/approx.py::TestApprox::test_exact_tolerance_does_not_warn[exactly-representable] PASSED [ 65%]
+testing/python/approx.py::TestApprox::test_exact_tolerance_does_not_warn[int-rel] PASSED [ 66%]
+testing/python/approx.py::TestApprox::test_decimal_repr_shows_effective_tolerance[kwargs0-2.60 \xb1 2.6e-6] PASSED [ 66%]
+testing/python/approx.py::TestApprox::test_decimal_repr_shows_effective_tolerance[kwargs1-2.60 \xb1 2.6e-6] PASSED [ 67%]
+testing/python/approx.py::TestApprox::test_decimal_repr_shows_effective_tolerance[kwargs2-2.60 \xb1 2.6e-2] PASSED [ 67%]
+testing/python/approx.py::TestApprox::test_decimal_repr_shows_effective_tolerance[kwargs3-2.60 \xb1 1.0e-2] PASSED [ 68%]
+testing/python/approx.py::TestApprox::test_decimal_repr_shows_effective_tolerance[kwargs4-2.60 \xb1 1.0e+0] PASSED [ 68%]
+testing/python/approx.py::TestApprox::test_decimal_repr_outside_float_range PASSED [ 69%]
+testing/python/approx.py::TestApprox::test_decimal_repr_nan_and_infinity PASSED [ 69%]
+testing/python/approx.py::TestApprox::test_decimal_repr_compare_is_float_free[sequence] PASSED [ 70%]
+testing/python/approx.py::TestApprox::test_decimal_repr_compare_is_float_free[sequence-divide-by-zero] PASSED [ 70%]
+testing/python/approx.py::TestApprox::test_decimal_repr_compare_is_float_free[mapping] PASSED [ 71%]
+testing/python/approx.py::TestApprox::test_decimal_repr_compare_is_float_free[mapping-divide-by-zero] PASSED [ 71%]
+testing/python/approx.py::TestApprox::test_mapping_relative_diff_undefined PASSED [ 72%]
+testing/python/approx.py::TestApprox::test_mixed_decimal_and_float_sequence_does_not_hide_float_operation PASSED [ 72%]
+testing/python/approx.py::TestApprox::test_decimal_nan_tolerance_raises_value_error PASSED [ 73%]
+testing/python/approx.py::TestApprox::test_allow_ordered_sequences_only PASSED [ 73%]
+testing/python/approx.py::TestApprox::test_strange_sequence PASSED       [ 74%]
+testing/python/approx.py::TestApprox::test_approx_dicts_with_mismatch_on_keys PASSED [ 74%]
+testing/python/approx.py::TestApprox::test_assertion_rewriting_works_with_approx_on_lhs PASSED [ 75%]
+testing/python/approx.py::TestApprox::test_scalar_rel_type_validation PASSED [ 75%]
+testing/python/approx.py::TestApprox::test_scalar_abs_type_validation PASSED [ 76%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_exactly_equal PASSED [ 76%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_within_tolerance PASSED [ 77%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_outside_tolerance PASSED [ 77%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_negative_difference PASSED [ 78%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_within_tolerance PASSED [ 78%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_outside_tolerance PASSED [ 79%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_within_tolerance PASSED [ 79%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_outside_tolerance PASSED [ 80%]
+testing/python/approx.py::TestApproxDatetime::test_requires_tolerance PASSED [ 80%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_rejects_rel PASSED [ 80%]
+testing/python/approx.py::TestApproxDatetime::test_abs_must_be_timedelta PASSED [ 81%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_must_be_number PASSED [ 81%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_must_be_non_negative PASSED [ 82%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_must_not_be_nan PASSED [ 82%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_must_not_be_infinite PASSED [ 83%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_abs_must_be_non_negative PASSED [ 83%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_with_abs PASSED [ 84%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_zero PASSED [ 84%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_rel_scales_with_expected PASSED [ 85%]
+testing/python/approx.py::TestApproxDatetime::test_rejects_nan_ok PASSED [ 85%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_repr PASSED  [ 86%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_repr PASSED [ 86%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_symmetry PASSED [ 87%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_ne_operator PASSED [ 87%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_with_timezone PASSED [ 88%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_error_message PASSED [ 88%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_zero PASSED [ 89%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_boundary_exact PASSED [ 89%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_microsecond_tolerance PASSED [ 90%]
+testing/python/approx.py::TestApproxDatetime::test_bool_context_raises PASSED [ 90%]
+testing/python/approx.py::TestApproxDatetime::test_wrong_type_comparison PASSED [ 91%]
+testing/python/approx.py::TestApproxDatetime::test_yield_comparisons PASSED [ 91%]
+testing/python/approx.py::TestApproxDatetime::test_repr_compare_with_incompatible_type PASSED [ 92%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_in_sequence PASSED [ 92%]
+testing/python/approx.py::TestApproxDatetime::test_timedelta_in_mapping PASSED [ 93%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_in_sequence PASSED [ 93%]
+testing/python/approx.py::TestApproxDatetime::test_datetime_in_mapping PASSED [ 94%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_scalar PASSED [ 94%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_empty_list PASSED [ 95%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_list PASSED [ 95%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_tuple PASSED [ 96%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_nested_lists PASSED [ 96%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_mixed_sequence PASSED [ 97%]
+testing/python/approx.py::TestRecursiveSequenceMap::test_map_over_sequence_like PASSED [ 97%]
+testing/python/approx.py::TestApprox::test_large_integer_assertion_failure FAILED [ 98%]
+testing/python/approx.py::TestApprox::test_unicode_plus_minus PASSED     [ 98%]
+testing/python/approx.py::TestApprox::test_inexact_float_tolerance_warns_once_at_the_call_site PASSED [ 99%]
+testing/python/approx.py::TestApprox::test_approx_on_unordered_mapping_with_mismatch PASSED [ 99%]
+testing/python/approx.py::TestApprox::test_approx_on_unordered_mapping_matching PASSED [100%]
+
+============================================================================================================== FAILURES ==============================================================================================================
+__________________________________________________________________________________ TestApprox.test_large_integers_with_absolute_tolerance[1-True-1] __________________________________________________________________________________
+testing/python/approx.py:453: in test_large_integers_with_absolute_tolerance
+    assert ((expected + difference) == approx(expected, abs=2)) is matches
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:583: in __eq__
+    if _is_nan(abs(self.expected)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:1134: in _is_nan
+    return math.isnan(val)
+           ^^^^^^^^^^^^^^^
+E   OverflowError: int too large to convert to float
+_________________________________________________________________________________ TestApprox.test_large_integers_with_absolute_tolerance[1-True--1] __________________________________________________________________________________
+testing/python/approx.py:453: in test_large_integers_with_absolute_tolerance
+    assert ((expected + difference) == approx(expected, abs=2)) is matches
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:583: in __eq__
+    if _is_nan(abs(self.expected)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:1134: in _is_nan
+    return math.isnan(val)
+           ^^^^^^^^^^^^^^^
+E   OverflowError: int too large to convert to float
+_________________________________________________________________________________ TestApprox.test_large_integers_with_absolute_tolerance[3-False-1] __________________________________________________________________________________
+testing/python/approx.py:453: in test_large_integers_with_absolute_tolerance
+    assert ((expected + difference) == approx(expected, abs=2)) is matches
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:583: in __eq__
+    if _is_nan(abs(self.expected)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:1134: in _is_nan
+    return math.isnan(val)
+           ^^^^^^^^^^^^^^^
+E   OverflowError: int too large to convert to float
+_________________________________________________________________________________ TestApprox.test_large_integers_with_absolute_tolerance[3-False--1] _________________________________________________________________________________
+testing/python/approx.py:453: in test_large_integers_with_absolute_tolerance
+    assert ((expected + difference) == approx(expected, abs=2)) is matches
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:583: in __eq__
+    if _is_nan(abs(self.expected)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/_pytest/approx.py:1134: in _is_nan
+    return math.isnan(val)
+           ^^^^^^^^^^^^^^^
+E   OverflowError: int too large to convert to float
+__________________________________________________________________________________________ TestApprox.test_large_integer_assertion_failure ___________________________________________________________________________________________
+/testbed/testing/python/approx.py:467: in test_large_integer_assertion_failure
+    result.stdout.fnmatch_lines(
+E   Failed: nomatch: '*comparison failed'
+E       and: '============================= test session starts =============================='
+E       and: 'platform linux -- Python 3.12.16, pytest-9.2.0+lab.13a3085e, pluggy-1.6.0 -- /usr/local/bin/python'
+E       and: 'cachedir: .pytest_cache'
+E       and: 'rootdir: /tmp/pytest-of-nobody/pytest-0/test_large_integer_assertion_failure0'
+E       and: 'collecting ... collected 1 item'
+E       and: ''
+E       and: 'test_large_integer_assertion_failure.py::test_outside_tolerance FAILED   [100%]'
+E       and: ''
+E       and: '=================================== FAILURES ==================================='
+E       and: '____________________________ test_outside_tolerance ____________________________'
+E       and: ''
+E       and: '    def test_outside_tolerance():'
+E       and: '        expected = 10**400'
+E       and: '>       assert expected + 3 == pytest.approx(expected, abs=2)'
+E       and: '               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'
+E       and: ''
+E       and: 'test_large_integer_assertion_failure.py:5: '
+E       and: '_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ '
+E       and: '/testbed/src/_pytest/approx.py:583: in __eq__'
+E       and: '    if _is_nan(abs(self.expected)):'
+E       and: '       ^^^^^^^^^^^^^^^^^^^^^^^^^^^'
+E       and: '_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ '
+E       and: ''
+E       and: 'val = 100000000000000000...0000000000000000000'
+E       and: ''
+E       and: '    def _is_nan(val: Any) -> bool:'
+E       and: '        # Decimal must not go through float(), which loses exactness and turns'
+E       and: '        # out-of-float-range values into infinities (see #15005).'
+E       and: '        if isinstance(val, Decimal):'
+E       and: '            return val.is_nan()'
+E       and: '>       return math.isnan(val)'
+E       and: '               ^^^^^^^^^^^^^^^'
+E       and: 'E       OverflowError: int too large to convert to float'
+E       and: ''
+E       and: '/testbed/src/_pytest/approx.py:1134: OverflowError'
+E       and: '=========================== short test summary info ============================'
+E       and: 'FAILED test_large_integer_assertion_failure.py::test_outside_tolerance - OverflowError: int too large to convert to float'
+E       and: '============================== 1 failed in 0.02s ==============================='
+E   remains unmatched: '*comparison failed'
+-------------------------------------------------------------------------------------------------------- Captured stdout call --------------------------------------------------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0+lab.13a3085e, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/pytest-of-nobody/pytest-0/test_large_integer_assertion_failure0
+collecting ... collected 1 item
+
+test_large_integer_assertion_failure.py::test_outside_tolerance FAILED   [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_outside_tolerance ____________________________
+
+    def test_outside_tolerance():
+        expected = 10**400
+>       assert expected + 3 == pytest.approx(expected, abs=2)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_large_integer_assertion_failure.py:5: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/testbed/src/_pytest/approx.py:583: in __eq__
+    if _is_nan(abs(self.expected)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+val = 100000000000000000...0000000000000000000
+
+    def _is_nan(val: Any) -> bool:
+        # Decimal must not go through float(), which loses exactness and turns
+        # out-of-float-range values into infinities (see #15005).
+        if isinstance(val, Decimal):
+            return val.is_nan()
+>       return math.isnan(val)
+               ^^^^^^^^^^^^^^^
+E       OverflowError: int too large to convert to float
+
+/testbed/src/_pytest/approx.py:1134: OverflowError
+=========================== short test summary info ============================
+FAILED test_large_integer_assertion_failure.py::test_outside_tolerance - OverflowError: int too large to convert to float
+============================== 1 failed in 0.02s ===============================
+====================================================================================================== short test summary info =======================================================================================================
+FAILED testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[1-True-1] - OverflowError: int too large to convert to float
+FAILED testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[1-True--1] - OverflowError: int too large to convert to float
+FAILED testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[3-False-1] - OverflowError: int too large to convert to float
+FAILED testing/python/approx.py::TestApprox::test_large_integers_with_absolute_tolerance[3-False--1] - OverflowError: int too large to convert to float
+FAILED testing/python/approx.py::TestApprox::test_large_integer_assertion_failure - Failed: nomatch: '*comparison failed'
+=================================================================================================== 5 failed, 200 passed in 1.99s ====================================================================================================

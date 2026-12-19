@@ -1,0 +1,28 @@
++----------------------------------------------------------------------+
+|  OpenHands SDK v1.73.1                                               |
+|                                                                      |
+|  Report a bug: github.com/OpenHands/software-agent-sdk/issues        |
+|  Get help: openhands.dev/joinslack                                   |
+|  Scale up: openhands.dev/product/sdk                                 |
+|                                                                      |
+|  Set OPENHANDS_SUPPRESS_BANNER=1 to hide this message                |
++----------------------------------------------------------------------+
+
+[12/18/26 22:55:43] WARNING  No persistence_dir provided; falling   state.py:681
+                             back to InMemoryFileStore. EventLog                
+                             data will not persist across requests.             
+[12/18/26 22:55:43] INFO     Created new conversation               state.py:766
+                             3417cb80-f40d-43f7-b26a-9c7271e8294d               
+[12/18/26 22:55:43] INFO     Loaded 1 tools from spec                base.py:599
+127.0.0.1 - - [18/Dec/2026 22:56:53] "POST /v1/chat/completions HTTP/1.1" 200 -
+/opt/lab/venv/lib/python3.12/site-packages/openhands/sdk/llm/utils/telemetry.py:674: UserWarning: Cost calculation failed: This model isn't mapped yet. model=sw403-a, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+  warnings.warn(f"Cost calculation failed: {e}")
+127.0.0.1 - - [18/Dec/2026 22:57:32] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:58:04] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:58:28] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:58:57] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 23:00:09] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 23:01:30] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 23:02:32] "POST /v1/chat/completions HTTP/1.1" 200 -
+[12/18/26 23:02:32] ERROR    Agent reached maximum    local_conversation.py:3104
+                             iterations limit (8).                              

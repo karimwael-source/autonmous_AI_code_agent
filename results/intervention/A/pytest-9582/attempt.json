@@ -1,0 +1,22 @@
+{
+  "base_commit": "461052fc4697c3c60d8bb629bc0b2a92a9ce651a",
+  "call_count": 8,
+  "config_sha256": "a1d27ce437d2653c9fd016df55ecb27a5d20dd4362add579f6b886756da2b122",
+  "digest": "298c3608ca747fa1e0a1148c0ed6bcf080e8c604700e65765c8edc8af7db72a1",
+  "elapsed_seconds": 409.3113,
+  "event_count": 19,
+  "image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "infra_failure": false,
+  "instance_id": "pytest-9582",
+  "model": "A",
+  "modelfile_sha256": "1ec2d65721349e3a52c84136b37019cce2dcbc353f243fb33f3c7c6cbf22bc7b",
+  "patch_sha256": "3b299fc4539f088c1c032c809e67c5449550a354b13a9951ffac3992ed3fcb9d",
+  "phase": "intervention",
+  "prompt_sha256": "6f380a5112282d2579c2fcd6698ba2146c5bf525c644787857c9fbefadf982cf",
+  "sdk_status": "ConversationExecutionStatus.ERROR",
+  "smoke": false,
+  "started_utc": "2026-12-18T22:55:43.734756+00:00",
+  "stop_reason": "iteration_cap",
+  "tag": "sw403-a",
+  "worker_sha256": "e2e2566be17782ae2fcca9395bd716d783872cd87d20e8d424be792c57c5efce"
+}

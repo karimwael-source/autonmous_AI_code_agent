@@ -1,0 +1,2 @@
+{"index": 1, "fired": true, "rules": ["budget"], "upstream": [{"reasoning_effort": "none", "messages": 2, "finish_reason": "tool_calls", "usage": {"prompt_tokens": 1396, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens": 146, "total_tokens": 1542}, "tool_calls": 1}], "elapsed_seconds": 458.2961}
+{"index": 2, "fired": true, "rules": ["budget"], "upstream": [{"reasoning_effort": "none", "messages": 4}], "error": "TimeoutError", "elapsed_seconds": 237.9538}

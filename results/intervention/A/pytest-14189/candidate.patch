@@ -1,0 +1,16 @@
+diff --git a/caplog_issue/test_caplog.py b/caplog_issue/test_caplog.py
+--- /dev/null
++++ b/caplog_issue/test_caplog.py
+@@ -0,0 +1,12 @@
++def test_caplog_fixture(caplog):
++    import logging
++    def no_capture_filter(log_record):
++        return False
++
++    with caplog.filtering(no_capture_filter):
++        logging.warning("Will not be captured")
++        with caplog.filtering(no_capture_filter):
++            logging.warning("Will also not be captured")
++        logging.warning("Will incorrectly be captured")
++
++    assert caplog.records == []  # Fails

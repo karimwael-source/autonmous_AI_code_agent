@@ -1,0 +1,12 @@
+diff --git a/bug.py b/bug.py
+--- /dev/null
++++ b/bug.py
+@@ -0,0 +1 @@
++from enum import Enum\nclass SomeEnum(Enum):\n    assert True
+diff --git a/pypi/pytest-6.2.5.txt b/pypi/pytest-6.2.5.txt
+--- /dev/null
++++ b/pypi/pytest-6.2.5.txt
+@@ -0,0 +1,3 @@
++[metadata]
++name = pytest
++version = 6.2.5
