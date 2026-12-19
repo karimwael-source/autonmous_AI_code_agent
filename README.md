@@ -180,6 +180,28 @@ An interrupted grader can read the preserved patch again. Existing verdicts are
 reused after the patch hash check. Preserve any interrupted agent directory for
 review. Never give the solver a second try to repair a grading issue.
 
+### Intervention and report
+
+The Track B proxy is [intervention/proxy.py](intervention/proxy.py). The selected model and target
+cause are recorded in [intervention/selection.json](intervention/selection.json). The proxy disables
+reasoning on requests that ask for it under the 1,024-token output limit, and retries an empty
+length-stopped reply once with a course-correction message. It logs every request to
+`proxy.jsonl` in the attempt folder. The paired runs refuse to start if any frozen input differs from
+the baseline.
+
+```powershell
+& $py harness/study.py intervention
+& $py analysis/parse_trajectories.py --require-complete
+& $py analysis/verify_evidence.py
+& $py report/build.py
+```
+
+The proxy can also run on its own in front of Ollama:
+`& $py intervention/proxy.py --listen 127.0.0.1:11435 --upstream http://127.0.0.1:11434/v1`.
+Infrastructure retries and grading repeats are listed in [results/operations.md](results/operations.md).
+The before/after table is [analysis/ablation.csv](analysis/ablation.csv) and the paper is
+[report/report.pdf](report/report.pdf).
+
 ## What is measured
 
 - The SDK worker uses LiteLLM's OpenAI-compatible interface and an internal
